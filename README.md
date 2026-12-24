@@ -26,7 +26,7 @@ I am a Fullstack Developer with 5 years of experience, specializing in the **TAL
 ---
 
 ### 🛠 Tech Stack
-* **Core:** PHP 7.2+, Laravel 7+
+* **Core:** PHP 5+, Laravel 5+
 * **Database:** MySQL, Redis
 * **Ecosystem:** Filament PHP, Livewire, Alpine.js
 * **DevOps:** Laravel Forge, VPS Management, Git
